@@ -2,6 +2,8 @@
 
 A Filipino word companion built to help users discover, search, and save meaningful Filipino words.
 
+**Live site:** [https://tinapaaay.github.io/Salin-Filipino-English-Dictionary/](https://tinapaaay.github.io/Salin-Filipino-English-Dictionary/)
+
 Salin is more than a simple translation dictionary. Each word includes a beginner-friendly meaning, pronunciation guide, example sentence, category, and related words.
 
 ## Features
